@@ -1,0 +1,20 @@
+name: "[auto] Vangara standards - nightly housekeeping"
+# What it does: Keeps the run list of this repository short (the latest 10 runs per workflow) by calling the central cleaner. It is for a repository with no CI of its own: the standard CI, Release and Ops pipelines trim their own runs and need no nightly run.
+#               Added automatically by vangara-ci-templates (Onboard new repositories); add the project's own CI, Release, Build and Ops next to it.
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup-runs:
+    permissions:
+      actions: write
+    uses: vangara-sandeep/vangara-ci-templates/.github/workflows/cleanup-runs-template.yml@v1.17.1
+    with:
+      retain-runs: 10
+    secrets: inherit
