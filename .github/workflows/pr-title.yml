@@ -1,0 +1,16 @@
+name: "[auto] PR title - Check the commit type"
+# What it does: Fails a pull request whose title does not start with a commit type (feat:, fix:, docs: and so on), because the squash-merge uses the title as the commit message and the next version is picked from it (Standard 05).
+#               Added automatically by vangara-ci-templates (Onboard new repositories). Runs on pull requests only; it is a visible warning, not a block, on a plan that cannot require checks.
+
+on:
+  pull_request:
+    branches: ["main"]
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  title:
+    name: "Check the pull request title"
+    uses: vangara-sandeep/vangara-ci-templates/.github/workflows/pr-title-template.yml@v1.17.1
