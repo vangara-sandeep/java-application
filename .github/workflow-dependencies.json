@@ -3,9 +3,9 @@
   "dependencies": {
     "vangara-ci-templates": {
       "repository": "vangara-sandeep/vangara-ci-templates",
-      "version": "1.17.1",
-      "ref": "v1.17.1",
-      "pinned_at": "2026-12-07T14:10:29.943Z",
+      "version": "1.18.0",
+      "ref": "v1.18.0",
+      "pinned_at": "2026-12-08T19:47:04.000Z",
       "workflows": {
         ".github/workflows/pr-title.yml": "pr-title-template.yml",
         ".github/workflows/standards.yml": "cleanup-runs-template.yml"

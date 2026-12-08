@@ -14,7 +14,7 @@ jobs:
   cleanup-runs:
     permissions:
       actions: write
-    uses: vangara-sandeep/vangara-ci-templates/.github/workflows/cleanup-runs-template.yml@v1.17.1
+    uses: vangara-sandeep/vangara-ci-templates/.github/workflows/cleanup-runs-template.yml@v1.18.0
     with:
       retain-runs: 10
     secrets: inherit
