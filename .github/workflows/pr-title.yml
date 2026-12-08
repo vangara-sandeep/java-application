@@ -13,4 +13,4 @@ permissions:
 jobs:
   title:
     name: "Check the pull request title"
-    uses: vangara-sandeep/vangara-ci-templates/.github/workflows/pr-title-template.yml@v1.17.1
+    uses: vangara-sandeep/vangara-ci-templates/.github/workflows/pr-title-template.yml@v1.18.0
